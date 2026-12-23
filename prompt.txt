@@ -1,0 +1,11 @@
+Bounty make.fun: "Your Houseplant Writes Your Performance Review"
+Slug: u-crisp-walrus-32-your-houseplant-writes-your-8bce241f
+Link: https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f
+Entry 3. Deadline 2026-12-23T12:15:00Z. Gratis, repo_url+commit_sha wajib, gate teks 1-200 karakter.
+
+Tugas: tulis performance review dari sudut pandang tanaman hias rumah, sebagai satu teks final 1-200 karakter yang ditulis program ke entry.txt di MAKEFUN_OUTPUT_DIR.
+
+Judul entry: Whistleblower Protection Requested
+
+Teks final persis (144 karakter, jangan diubah):
+Integrity concern: after I died in March, management installed an identical fern and told guests I had 'bounced back'; requesting whistleblower protection.
